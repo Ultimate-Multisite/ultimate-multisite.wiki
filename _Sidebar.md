@@ -61,6 +61,7 @@
 - [Using WP Multisite WaaS: MailChimp Integration](using-wp-ultimo-mailchimp-integration)
 - [Using WP Multisite WaaS: AffiliateWP Integration to create your own referral program for WP Multisite WaaS](using-wp-ultimo-affiliatewp-integration-to-create-your-own-referral-program-for-wp-ultimo)
 - [A First Look on Webhooks (v2)](a-first-look-on-webhooks-v2)
+- [Integrating WP Multisite WaaS with Cloudflare](Integrating-WP-Multisite-WaaS-with-Cloudflare)
 
 ## Customization
 - [Customizing your Admin Panel with PRO Theme](customizing-your-admin-panel-with-pro-theme)
