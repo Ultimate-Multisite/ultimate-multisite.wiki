@@ -36,6 +36,17 @@
 - [How to configure domain mapping (v1)](how-to-configure-domain-mapping-v1)
 - [Setting the Sunrise constant to true on Closte](setting-the-sunrise-constant-to-true-on-closte)
 
+## Host Provider Integrations
+- [Closte Integration](Closte-Integration)
+- [Cloudflare Integration](Cloudflare-Integration)
+- [Cloudways Integration](Cloudways-Integration)
+- [cPanel Integration](cPanel-Integration)
+- [GridPane Integration](GridPane-Integration)
+- [RunCloud Integration](Runcloud-Integration)
+- [ServerPilot Integration](ServerPilot-Integration)
+- [WP Engine Integration](WP-Engine-Integration)
+- [WPMU DEV Integration](WPMU-DEV-Integration)
+
 ## Payment Gateways
 - [Setting Up The Stripe Gateway (v2)](setting-up-the-stripe-gateway-v2)
 - [Setting Up The PayPal Gateway (v2)](setting-up-the-paypal-gateway-v2)
@@ -61,7 +72,6 @@
 - [Using WP Multisite WaaS: MailChimp Integration](using-wp-ultimo-mailchimp-integration)
 - [Using WP Multisite WaaS: AffiliateWP Integration to create your own referral program for WP Multisite WaaS](using-wp-ultimo-affiliatewp-integration-to-create-your-own-referral-program-for-wp-ultimo)
 - [A First Look on Webhooks (v2)](a-first-look-on-webhooks-v2)
-- [Integrating WP Multisite WaaS with Cloudflare](Integrating-WP-Multisite-WaaS-with-Cloudflare)
 
 ## Customization
 - [Customizing your Admin Panel with PRO Theme](customizing-your-admin-panel-with-pro-theme)
