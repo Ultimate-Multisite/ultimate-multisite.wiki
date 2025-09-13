@@ -13,7 +13,7 @@ Closte is a managed WordPress hosting platform built on Google Cloud infrastruct
 
  Follow this [guid](https://github.com/Multisite-Ultimate/multisite-ultimate/wiki/setting-the-sunrise-constant-to-true-on-closte) to learn how to add 
 ```php
-define('SUNRISE', 1); 
+define('SUNRISE', true); 
 ```
 to wp-config.php
 
