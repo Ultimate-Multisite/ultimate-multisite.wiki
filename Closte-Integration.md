@@ -9,6 +9,14 @@ Closte is a managed WordPress hosting platform built on Google Cloud infrastruct
 - Wildcard domain support
 - No configuration needed if running on Closte
 
+## Sunrise
+
+ Follow this [guid](https://github.com/Multisite-Ultimate/multisite-ultimate/wiki/setting-the-sunrise-constant-to-true-on-closte) to learn how to add 
+```php
+define('SUNRISE', 1); 
+```
+to wp-config.php
+
 ## Requirements
 The following constant must be defined in your `wp-config.php` file if you're using Closte:
 
