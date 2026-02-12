@@ -8,14 +8,12 @@ RunCloud is a cloud-based server management platform that allows you to easily d
 - SSL certificate management
 - Domain removal when mappings are deleted
 
-## UPDATE
-Runcloud is discontining V2 of the API and everyone must start using V3 which is only supported by Ultimate Multisite 2.4.9 and you'll need to get a API TOKEN. You can get your API Token inside Runcloud Workspace > Settings > API Management.
-
 ## Requirements
 The following constants must be defined in your `wp-config.php` file:
 
 ```php
-define('WU_RUNCLOUD_API_TOKEN', 'your_api_token');
+define('WU_RUNCLOUD_API_KEY', 'your_api_key');
+define('WU_RUNCLOUD_API_SECRET', 'your_api_secret');
 define('WU_RUNCLOUD_SERVER_ID', 'your_server_id');
 define('WU_RUNCLOUD_APP_ID', 'your_app_id');
 ```
@@ -25,10 +23,10 @@ define('WU_RUNCLOUD_APP_ID', 'your_app_id');
 ### 1. Get Your RunCloud API Credentials
 
 1. Log in to your RunCloud dashboard
-2. Go to Wordspace
-3. Select Settings
-4. Click API Management
-5. Generate API Token
+2. Go to "User Profile" (click on your profile picture in the top-right corner)
+3. Select "API" from the menu
+4. Click "Generate API Key" if you don't already have one
+5. Copy your API Key and API Secret
 
 ### 2. Get Your Server and App IDs
 
@@ -43,7 +41,8 @@ define('WU_RUNCLOUD_APP_ID', 'your_app_id');
 Add the following constants to your `wp-config.php` file:
 
 ```php
-define('WU_RUNCLOUD_API_TOKEN', 'your_api_token');
+define('WU_RUNCLOUD_API_KEY', 'your_api_key');
+define('WU_RUNCLOUD_API_SECRET', 'your_api_secret');
 define('WU_RUNCLOUD_SERVER_ID', 'your_server_id');
 define('WU_RUNCLOUD_APP_ID', 'your_app_id');
 ```
