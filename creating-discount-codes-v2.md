@@ -1,8 +1,8 @@
-# Creating Discount Codes (v2)
+# Creating Discount Codes
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Creating Discount Codes (v2)](https://ultimatemultisite.com/docs/user-guide/configuration/creating-discount-codes)
+This page is now at: [Creating Discount Codes](https://ultimatemultisite.com/docs/user-guide/configuration/creating-discount-codes)
 
 ---
 

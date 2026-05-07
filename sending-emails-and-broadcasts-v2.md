@@ -1,8 +1,8 @@
-# Sending Emails and Broadcasts (v2)
+# Sending Emails and Broadcasts
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Sending Emails and Broadcasts (v2)](https://ultimatemultisite.com/docs/user-guide/miscellaneous/sending-emails-and-broadcasts)
+This page is now at: [Sending Emails and Broadcasts](https://ultimatemultisite.com/docs/user-guide/miscellaneous/sending-emails-and-broadcasts)
 
 ---
 

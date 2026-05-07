@@ -1,8 +1,8 @@
-# Installing Ultimate Multisite (v2)
+# Installing Ultimate Multisite
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Installing Ultimate Multisite (v2)](https://ultimatemultisite.com/docs/user-guide/getting-started/installing-ultimate-multisite)
+This page is now at: [Installing Ultimate Multisite](https://ultimatemultisite.com/docs/user-guide/getting-started/installing-ultimate-multisite)
 
 ---
 

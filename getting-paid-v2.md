@@ -1,8 +1,8 @@
-# Getting Paid (v2)
+# Getting Paid
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Getting Paid (v2)](https://ultimatemultisite.com/docs/user-guide/payment-gateways/getting-paid)
+This page is now at: [Getting Paid](https://ultimatemultisite.com/docs/user-guide/payment-gateways/getting-paid)
 
 ---
 

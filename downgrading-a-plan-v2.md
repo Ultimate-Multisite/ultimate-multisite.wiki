@@ -1,8 +1,8 @@
-# Downgrading a plan (v2)
+# Downgrading a plan
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Downgrading a plan (v2)](https://ultimatemultisite.com/docs/user-guide/client-management/downgrading-a-plan)
+This page is now at: [Downgrading a plan](https://ultimatemultisite.com/docs/user-guide/client-management/downgrading-a-plan)
 
 ---
 

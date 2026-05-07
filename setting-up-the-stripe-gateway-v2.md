@@ -1,8 +1,8 @@
-# Setting Up The Stripe Gateway (v2)
+# Setting Up The Stripe Gateway
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Setting Up The Stripe Gateway (v2)](https://ultimatemultisite.com/docs/user-guide/payment-gateways/stripe)
+This page is now at: [Setting Up The Stripe Gateway](https://ultimatemultisite.com/docs/user-guide/payment-gateways/stripe)
 
 ---
 

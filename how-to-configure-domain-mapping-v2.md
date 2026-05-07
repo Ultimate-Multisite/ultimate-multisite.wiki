@@ -1,8 +1,8 @@
-# How to Configure Domain Mapping (v2)
+# How to Configure Domain Mapping
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [How to Configure Domain Mapping (v2)](https://ultimatemultisite.com/docs/user-guide/domain-mapping/how-to-configure-domain-mapping)
+This page is now at: [How to Configure Domain Mapping](https://ultimatemultisite.com/docs/user-guide/domain-mapping/how-to-configure-domain-mapping)
 
 ---
 

@@ -1,8 +1,8 @@
-# Code Snippets for v2
+# Code Snippets
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Code Snippets for v2](https://ultimatemultisite.com/docs/user-guide/development/code-snippets)
+This page is now at: [Code Snippets](https://ultimatemultisite.com/docs/user-guide/development/code-snippets)
 
 ---
 

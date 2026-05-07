@@ -1,8 +1,8 @@
-# Understanding your Dashboard (v2)
+# Understanding your Dashboard
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Understanding your Dashboard (v2)](https://ultimatemultisite.com/docs/user-guide/administration/understanding-the-dashboard)
+This page is now at: [Understanding your Dashboard](https://ultimatemultisite.com/docs/user-guide/administration/understanding-the-dashboard)
 
 ---
 

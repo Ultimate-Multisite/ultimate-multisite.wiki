@@ -1,8 +1,8 @@
-# Upgrading a Plan (v2)
+# Upgrading a Plan
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Upgrading a Plan (v2)](https://ultimatemultisite.com/docs/user-guide/client-management/upgrading-a-plan)
+This page is now at: [Upgrading a Plan](https://ultimatemultisite.com/docs/user-guide/client-management/upgrading-a-plan)
 
 ---
 

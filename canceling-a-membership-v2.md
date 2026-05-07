@@ -1,8 +1,8 @@
-# Canceling a Membership (v2)
+# Canceling a Membership
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Canceling a Membership (v2)](https://ultimatemultisite.com/docs/user-guide/client-management/canceling-a-membership)
+This page is now at: [Canceling a Membership](https://ultimatemultisite.com/docs/user-guide/client-management/canceling-a-membership)
 
 ---
 

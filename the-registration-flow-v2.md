@@ -1,8 +1,8 @@
-# The Registration Flow (v2)
+# The Registration Flow
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [The Registration Flow (v2)](https://ultimatemultisite.com/docs/user-guide/configuration/the-registration-flow)
+This page is now at: [The Registration Flow](https://ultimatemultisite.com/docs/user-guide/configuration/the-registration-flow)
 
 ---
 

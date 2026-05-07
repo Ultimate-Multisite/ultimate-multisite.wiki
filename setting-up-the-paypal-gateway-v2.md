@@ -1,8 +1,8 @@
-# Setting Up The PayPal Gateway (v2)
+# Setting Up The PayPal Gateway
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Setting Up The PayPal Gateway (v2)](https://ultimatemultisite.com/docs/user-guide/payment-gateways/paypal)
+This page is now at: [Setting Up The PayPal Gateway](https://ultimatemultisite.com/docs/user-guide/payment-gateways/paypal)
 
 ---
 

@@ -1,8 +1,8 @@
-# Creating your First Subscription Product (v2)
+# Creating your First Subscription Product
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Creating your First Subscription Product (v2)](https://ultimatemultisite.com/docs/user-guide/configuration/creating-your-first-subscription-product)
+This page is now at: [Creating your First Subscription Product](https://ultimatemultisite.com/docs/user-guide/configuration/creating-your-first-subscription-product)
 
 ---
 

@@ -1,8 +1,8 @@
-# Site Templates (v2)
+# Site Templates
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Site Templates (v2)](https://ultimatemultisite.com/docs/user-guide/configuration/site-templates)
+This page is now at: [Site Templates](https://ultimatemultisite.com/docs/user-guide/configuration/site-templates)
 
 ---
 

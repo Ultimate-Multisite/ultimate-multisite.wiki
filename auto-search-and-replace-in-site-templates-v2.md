@@ -1,8 +1,8 @@
-# Auto Search and Replace in Site Templates (v2)
+# Auto Search and Replace in Site Templates
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Auto Search and Replace in Site Templates (v2)](https://ultimatemultisite.com/docs/user-guide/configuration/auto-search-and-replace-in-site-templates)
+This page is now at: [Auto Search and Replace in Site Templates](https://ultimatemultisite.com/docs/user-guide/configuration/auto-search-and-replace-in-site-templates)
 
 ---
 

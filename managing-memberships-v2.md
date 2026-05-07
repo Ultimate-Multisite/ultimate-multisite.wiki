@@ -1,8 +1,8 @@
-# Managing Memberships (v2)
+# Managing Memberships
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Managing Memberships (v2)](https://ultimatemultisite.com/docs/user-guide/administration/managing-memberships)
+This page is now at: [Managing Memberships](https://ultimatemultisite.com/docs/user-guide/administration/managing-memberships)
 
 ---
 

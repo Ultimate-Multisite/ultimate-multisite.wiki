@@ -1,8 +1,8 @@
-# Your Client's Websites (v2)
+# Your Client's Websites
 
 The Ultimate Multisite documentation has moved to a new home.
 
-This page is now at: [Your Client's Websites (v2)](https://ultimatemultisite.com/docs/user-guide/client-management/client-websites)
+This page is now at: [Your Client's Websites](https://ultimatemultisite.com/docs/user-guide/client-management/client-websites)
 
 ---
 
