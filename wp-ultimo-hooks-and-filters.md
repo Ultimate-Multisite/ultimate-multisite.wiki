@@ -1,9 +1,7 @@
 # Ultimate Multisite Hooks and filters
 
-The Ultimate Multisite documentation has moved to a new home.
+Ultimate Multisite is made up of a whole load of functions and database queries. It has hooks and filters that will allow you to modify or add new code to existing functions.
 
-This page is now at: [Ultimate Multisite Hooks and filters](https://ultimatemultisite.com/docs/user-guide/development/hooks-and-filters)
+We created a list of these hooks and filters as a reference to help advanced users further customize their network. You can access the list from Github by clicking the link below.
 
----
-
-Browse all documentation: [ultimatemultisite.com/docs](https://ultimatemultisite.com/docs/).
+<https://github.com/next-press/wp-ultimo-hooks-and-filters/blob/main/wp-ultimo.md>
